@@ -3,15 +3,14 @@
         <div class="max-w-4xl mx-auto sm:px-6 lg:px-8 space-y-6">
             {{-- gambar--}}
             <div x-data="{
-    activeImage: '{{ $product->images->count()
-        ? asset('storage/' . (
-            $product->images->where('is_primary', true)->first()->image_url
-            ?? $product->images->first()->image_url
-        ))
-        : 'https://via.placeholder.com/1200x600?text=No+Image'
+                activeImage: '{{ $product->images->count()
+                    ? asset('storage/' . (
+                    $product->images->where('is_primary', true)->first()->image_url
+                    ?? $product->images->first()->image_url
+             ))
+        : ''
     }}'
 }" class="space-y-4">
-
 
                 <div class="overflow-hidden rounded-xl border bg-white shadow
                         dark:bg-gray-800 dark:border-gray-600">
@@ -34,16 +33,28 @@
             </div>
 
             {{--info produk--}}
-            <div class="bg-white dark:bg-gray-800 dark:border dark:border-gray-600 shadow rounded-lg p-6 space-y-2">
-                <h1 class="text-2xl font-bold text-gray-900 dark:text-gray-100">
-                    {{ $product->name }}
-                </h1>
-                <p class="text-blue-600 font-semibold">
-                    Rp {{ number_format($product->base_price, 0, ',', '.') }}
-                </p>
-                <p class="text-sm text-gray-600 dark:text-gray-300">
-                    {{ $product->description }}
-                </p>
+            <div class="bg-white dark:bg-gray-800 dark:border dark:border-gray-600 shadow rounded-lg p-6">
+                <div class="flex items-start gap-4">
+                    @if(isset($product) && $product->brand && $product->brand->logo)
+                    <div
+                        class="w-16 h-16 shrink-0 rounded-full overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900 shadow-sm">
+                        <img src="{{ asset('logo/' . $product->brand->logo) }}" alt="{{ $product->brand->name }}"
+                            class="w-full h-full object-cover">
+                    </div>
+                    @endif
+                    <div class="space-y-2">
+
+                        <h1 class="text-2xl font-bold text-gray-900 dark:text-gray-100">
+                            {{ $product->name }}
+                        </h1>
+                        <p class="text-blue-600 font-semibold">
+                            Rp {{ number_format($product->base_price, 0, ',', '.') }}
+                        </p>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">
+                            {{ $product->description }}
+                        </p>
+                    </div>
+                </div>
             </div>
 
             {{--kategori--}}
