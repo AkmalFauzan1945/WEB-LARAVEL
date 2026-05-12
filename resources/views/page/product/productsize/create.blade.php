@@ -12,8 +12,7 @@
                 <div class="p-6 text-gray-900 dark:text-gray-100">
 
                     <h3 class="text-lg font-semibold mb-4">
-                        Add Size for:
-                        <span class="text-blue-500">{{ $product->name }}</span>
+                        Add Product Size
                     </h3>
 
                     {{-- ERROR --}}

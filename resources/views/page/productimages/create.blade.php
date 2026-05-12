@@ -12,8 +12,7 @@
                 <div class="p-6 text-gray-900 dark:text-gray-100">
 
                     <h3 class="text-lg font-semibold mb-4">
-                        Upload Image for:
-                        <span class="text-blue-500">{{ $product->name }}</span>
+                        Add Product Image
                     </h3>
 
                     @if ($errors->any())

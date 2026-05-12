@@ -12,7 +12,7 @@
                 <div class="p-6 text-gray-900 dark:text-gray-100">
 
                     <h3 class="text-lg font-semibold mb-4">
-                        Add Product Variant
+                        Add Product Variant Color
                     </h3>
 
                     {{-- ERROR HANDLING --}}
@@ -49,8 +49,9 @@
                                 Color Code
                             </label>
 
-                            <input type="color" name="color_code"
-                                class="w-16 h-10 p-1 border rounded-lg dark:bg-gray-700 dark:border-gray-600">
+                            <input type="text" name="color_code"
+                                class="w-full border rounded-lg p-2 dark:bg-gray-700 dark:border-gray-600"
+                                placeholder="#000000">
                         </div>
 
                         <input type="hidden" name="stock" value="0">
