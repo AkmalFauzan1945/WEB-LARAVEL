@@ -20,6 +20,6 @@ class VariantStock extends Model
 
     public function size()
     {
-        return $this->belongsTo(ProductSizes::class, 'size_id');
+        return $this->belongsTo(ProductSize::class, 'size_id');
     }
 }

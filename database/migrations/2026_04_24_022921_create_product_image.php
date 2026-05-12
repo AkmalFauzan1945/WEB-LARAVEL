@@ -10,16 +10,10 @@ return new class extends Migration
     {
         Schema::create('product_images', function (Blueprint $table) {
             $table->id();
-
-            // relasi ke product
             $table->unsignedBigInteger('product_id');
-
             $table->text('image_url');
             $table->boolean('is_primary')->default(0);
-
             $table->timestamps();
-
-            // foreign key (optional tapi bagus)
             $table->foreign('product_id')
                   ->references('id')
                   ->on('products')

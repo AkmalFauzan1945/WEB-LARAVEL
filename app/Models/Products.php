@@ -17,7 +17,6 @@ protected $fillable = [
     'base_price',
     'is_active',
 ];
-
     protected $table = 'products';
 
     public function brand()
@@ -28,17 +27,16 @@ protected $fillable = [
     {
         return $this->belongsTo(Categories::class, "category_id", "id");
     }
-public function images()
-{
-    return $this->hasMany(ProductImages::class, 'product_id');
-}
-public function variants()
-{
-    return $this->hasMany(\App\Models\ProductVariant::class, 'product_id');
-}
-public function sizes()
-{
-    return $this->hasMany(ProductSize::class, 'product_id');
-}
-
+    public function images()
+    {
+        return $this->hasMany(ProductImages::class, 'product_id');
+    }
+    public function variants()
+    {   
+        return $this->hasMany(\App\Models\ProductVariant::class, 'product_id');
+    }
+    public function sizes()
+    {
+        return $this->hasMany(ProductSize::class, 'product_id');
+    }   
 }

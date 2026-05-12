@@ -8,17 +8,16 @@ use Illuminate\Http\Request;
 
 class ProductImages_controller extends Controller
 {
-    // FORM TAMBAH IMAGE
+    // gambar +
     public function create(Request $request)
     {
         $product = Products::findOrFail($request->product_id);
-
         return view('page.productimages.create', compact('product'));
     }
 
-    // SIMPAN IMAGE
-public function store(Request $request)
-{
+    //simpan si gambar
+    public function store(Request $request)
+    {
     $request->validate([
         'product_id' => 'required|exists:products,id',
         'image' => 'required|image|mimes:jpg,png,jpeg|max:2048'

@@ -11,7 +11,6 @@ class ProductsVariants_controller extends Controller
     public function create(Request $request)
     {
         $product = Products::findOrFail($request->product_id);
-
         return view('page.product.productvariant.create', compact('product'));
     }
 
@@ -23,7 +22,7 @@ class ProductsVariants_controller extends Controller
             'stock'      => 'required|integer|min:0',
         ]);
 
-ProductVariant::create([
+    ProductVariant::create([
     'product_id' => $request->product_id,
     'color_name' => $request->color,
     'color_code' => $request->color_code ?? '#000000',

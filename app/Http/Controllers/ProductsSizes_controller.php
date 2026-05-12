@@ -11,7 +11,6 @@ class ProductsSizes_controller extends Controller
     public function create(Request $request)
     {
         $product = Products::findOrFail($request->product_id);
-
         return view('page.product.productsize.create', compact('product'));
     }
 
