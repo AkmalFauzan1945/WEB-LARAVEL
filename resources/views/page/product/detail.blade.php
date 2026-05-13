@@ -73,7 +73,7 @@
             {{-- ukuran --}}
             <div class="bg-white dark:bg-gray-800 dark:border dark:border-gray-600 shadow rounded-lg p-6">
                 <h3 class="font-semibold mb-4 text-gray-900 dark:text-gray-100">
-                    Sizes
+                    Tags
                 </h3>
 
                 <div class="flex flex-wrap gap-2">
@@ -94,7 +94,7 @@
             {{-- variant --}}
             <div class="bg-white dark:bg-gray-800 dark:border dark:border-gray-600 shadow rounded-lg p-6">
                 <h3 class="font-semibold mb-4 text-gray-900 dark:text-gray-100">
-                    Variants
+                    Variants Colors
                 </h3>
 
                 <div class="grid md:grid-cols-3 gap-3">
@@ -131,17 +131,17 @@
                         class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 group-hover:bg-blue-200 group-hover:text-blue-700 transition-all duration-300">
                     </div>
                     <div class="pl-2 pr-6 py-2 text-xs font-medium">
-                        Add Variant
+                        Add Color
                     </div>
                 </a>
 
                 <a href="{{ route('product-size.create', ['product_id' => $product->id]) }}"
-                    class="group inline-flex items-center bg-gray-200 hover:bg-gray-800 text-gray-700 hover:text-white rounded-full transition-all duration-300 hover:shadow-md active:scale-95">
+                    class="group inline-flex items-center bg-yellow-200 hover:bg-yellow-800 text-yellow-700 hover:text-white rounded-full transition-all duration-300 hover:shadow-md active:scale-95">
                     <div
-                        class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-100 text-gray-700 group-hover:bg-gray-700 group-hover:text-white transition-all duration-300">
+                        class="w-8 h-8 flex items-center justify-center rounded-full bg-yellow-100 text-yellow-700 group-hover:bg-yellow-700 group-hover:text-white transition-all duration-300">
                     </div>
                     <div class="pl-2 pr-6 py-2 text-xs font-medium">
-                        Add Size
+                        Add Tags
                     </div>
                 </a>
 

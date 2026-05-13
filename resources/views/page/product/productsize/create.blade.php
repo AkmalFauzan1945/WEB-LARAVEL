@@ -1,7 +1,7 @@
 <x-app-layout>
     <x-slot name="header">
         <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-200 leading-tight">
-            Add Product Size
+            Add Product Tags (Size)
         </h2>
     </x-slot>
 
@@ -10,7 +10,7 @@
             <div class="bg-white dark:bg-gray-800 shadow-sm rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <h3 class="text-lg font-semibold mb-4">
-                        Add Product Size
+                        Add Product Tags (Size)
                     </h3>
                     @if ($errors->any())
                     <div class="mb-4 p-4 bg-red-100 text-red-700 rounded-lg">
@@ -26,9 +26,9 @@
                         <input type="hidden" name="product_id" value="{{ $product->id }}">
                         <div>
                             <label class="block text-sm font-medium mb-2">
-                                Size
+                                Tags
                             </label>
-                            <input type="text" name="size_name" placeholder="S / M / L / XL"
+                            <input type="text" name="size_name" placeholder="Brands"
                                 class="w-full border rounded-lg p-2 dark:bg-gray-700 dark:border-gray-600" required>
                         </div>
                         <input type="hidden" name="stock" value="0">
@@ -41,7 +41,7 @@
                             <i class="fi fi-sr-disk text-sm"></i>
                         </div>
                     <div class="pl-2 pr-6 py-2 text-xs font-medium">
-                        Save Size
+                        Save
                     </div>
                     </button>
                     
